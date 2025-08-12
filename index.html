@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="./login.html">
+      <h2>registration form</h2>
+      <label>name<input type="text" /></label><br />
+      <label>email<input type="email" /></label><br />
+      <label>password<input type="password" /></label><br />
+      <label>confirm-password<input type="password" /></label><br />
+      <label>mobile number<input type="tel" /></label><br />
+      <hr />
+      <h4>Gender</h4>
+      <input type="radio" name="gender" id="male" />
+      <label for="male">Male</label><br />
+      <input type="radio" name="gender" id="female" />
+      <label for="female">Female</label><br />
+      <hr />
+      <h4>City</h4>
+      <select name="city" id="city">
+        <option value="Vijayawa">Vijayawada</option>
+        <option value="Hyderabad">Hyderabad</option>
+        <option value="Mangalagiri">Manglagiri</option>
+        <option value="Chennai">Chennai</option>
+        <option value="Bengaluru">Bengaluru</option>
+      </select>
+      <hr />
+      <br />
+      <h4>address</h4>
+      <textarea name="address" rows="5" cols="30" id="address"></textarea>
+      <hr />
+      <h4>Profile Picture</h4>
+      <input type="file" name="file" />
+
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>
